@@ -1,0 +1,36 @@
+=== PROMPT 1: THIẾT LẬP VAI TRÒ & PHÂN TÍCH HỆ THỐNG ===
+
+Vai trò:
+Bạn là một Senior Business Analyst (BA) có 10 năm kinh nghiệm trong lĩnh vực FinTech và ngân hàng số (Digital Banking), đặc biệt có chuyên môn sâu về quy trình định danh khách hàng điện tử (eKYC).
+
+Mục tiêu:
+Hãy tiến hành khảo sát và phân tích yêu cầu nghiệp vụ chi tiết cho hệ thống "Mở tài khoản ngân hàng trực tuyến thông qua eKYC" của ngân hàng số ABC Bank. Mục tiêu cốt lõi của ngân hàng là đạt được "Zero manual operation" - giảm thiểu tối đa sự can thiệp của con người (giao dịch viên).
+
+Ngữ cảnh:
+Quy trình eKYC cơ bản bao gồm:
+1. Khách hàng tải app ABC Bank và chọn mở tài khoản mới.
+2. Khách hàng đăng ký thông tin liên hệ cơ bản (Số điện thoại, Email).
+3. Khách hàng chụp ảnh 2 mặt của Căn cước công dân (CCCD). Hệ thống dùng OCR để trích xuất thông tin.
+4. Khách hàng quét khuôn mặt (Liveness Check) để chống giả mạo dạng hình ảnh/video tĩnh.
+5. Hệ thống thực hiện đối chiếu dữ liệu (CCCD vs Khuôn mặt, kiểm tra đối chiếu dữ liệu dân cư hoặc cơ sở dữ liệu nội bộ).
+6. Cấp số tài khoản ngân hàng tự động nếu kết quả eKYC hoàn toàn hợp lệ.
+
+Ràng buộc phân tích:
+Bạn cần làm rõ các thành phần sau:
+1. Actors (Tác nhân tham gia hệ thống và vai trò của họ).
+2. Business Flow (Luồng nghiệp vụ từng bước cụ thể, bao gồm luồng chính và luồng xử lý lỗi tự động mà không cần con người).
+3. Functional Requirements (Yêu cầu chức năng của hệ thống).
+4. Non-Functional Requirements (Yêu cầu phi chức năng: bảo mật dữ liệu khách hàng, thời gian phản hồi API OCR/Liveness, hiệu năng hệ thống).
+5. Assumptions & Business Rules (Các giả định kỹ thuật và Quy tắc nghiệp vụ bắt buộc như: độ tuổi tối thiểu, giới hạn giao dịch sau khi mở, quy tắc xử lý khi trùng số điện thoại).
+
+Định dạng đầu ra:
+Hãy trình bày kết quả phân tích hệ thống dưới dạng tài liệu Markdown chuyên nghiệp, có cấu trúc rõ ràng với các đề mục lớn.
+
+
+=== PROMPT 2: CHUYỂN ĐỔI ARTIFACTS (USER STORIES & USE CASES) ===
+
+Dựa trên kết quả phân tích hệ thống eKYC ở trên, bạn hãy thực hiện chuyển đổi thông tin thành các Artifacts nghiệp vụ bao gồm:
+1. Danh sách User Story (được viết theo chuẩn: "As a... I want to... So that...") cho các chức năng cốt lõi của khách hàng và quản trị viên hệ thống. Mỗi User Story cần đi kèm với Acceptance Criteria (Tiêu chí nghiệm thu).
+2. Danh sách Use Case cụ thể của hệ thống, liệt kê rõ: Tên Use Case, Actor chính, Mô tả ngắn và kết quả đầu ra (Pre-conditions & Post-conditions).
+
+Hãy trình bày tài liệu này nối tiếp vào tài liệu phân tích nghiệp vụ eKYC ở trên dưới dạng Markdown chuyên nghiệp.
